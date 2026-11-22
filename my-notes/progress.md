@@ -9,3 +9,4 @@
 - Lesson 7 Docker for AI: complete
 - Lesson 8 Editor Setup: complete (VS Code, Pylance, Black, Ruff, project .vscode settings)
 - Lesson 10 Terminal & Shell: complete
+- Lesson 9 Data Management: complete
