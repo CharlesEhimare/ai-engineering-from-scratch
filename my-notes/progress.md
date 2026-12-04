@@ -10,3 +10,4 @@
 - Lesson 8 Editor Setup: complete (VS Code, Pylance, Black, Ruff, project .vscode settings)
 - Lesson 10 Terminal & Shell: complete
 - Lesson 9 Data Management: complete
+- Lesson 11 Linux for AI: complete (Ubuntu container practice, permissions, apt, df/du, rsync)
