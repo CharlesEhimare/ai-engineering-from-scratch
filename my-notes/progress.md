@@ -11,3 +11,4 @@
 - Lesson 10 Terminal & Shell: complete
 - Lesson 9 Data Management: complete
 - Lesson 11 Linux for AI: complete (Ubuntu container practice, permissions, apt, df/du, rsync)
+- Lesson 12 Debugging & Profiling: complete (pdb, cProfile, tracemalloc, TensorBoard overfitting demo)
