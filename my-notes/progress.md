@@ -12,3 +12,5 @@
 - Lesson 9 Data Management: complete
 - Lesson 11 Linux for AI: complete (Ubuntu container practice, permissions, apt, df/du, rsync)
 - Lesson 12 Debugging & Profiling: complete (pdb, cProfile, tracemalloc, TensorBoard overfitting demo)
+- Lesson 13 Python for AI Engineering: complete (3 silent traps, 31 tests passing, median, matvec crossover at n=16)
+- PHASE 0 COMPLETE
